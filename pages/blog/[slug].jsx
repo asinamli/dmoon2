@@ -59,7 +59,7 @@ const PageBlogSingle = ({ post }) => {
 
                                 {/* Lightbox Images */}
                                 <div className="row g-3 mt-3">
-                                    {post.media.map((image, index) => (
+                                    {post.media && post.media.map((image, index) => (
                                         <div key={index} className="col-12 col-md-6">
                                             <div className="img-link-box">
                                                 <a className="glightbox" onClick={() => handleImageClick(index)}>

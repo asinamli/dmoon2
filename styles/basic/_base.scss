@@ -8,9 +8,9 @@ html, body {
 body {
 	overflow-x: hidden;
 	position: relative;
-	background: white;
-	color: $primary;
-	@extend .theme-light;
+	background: $dmoon-dark;
+	color: $dmoon-text-light;
+	@extend .theme-dmoon-dark;
 }
 main {
 	position: relative;
@@ -21,6 +21,37 @@ main {
 .container-fluid {
 	position: relative;
 	padding: 0 30px;
+}
+
+//
+// D'Moon Patisserie Dark Theme //
+//
+.theme-dmoon-dark {
+	color: $dmoon-text-light;
+	background-color: $dmoon-dark;
+	
+	h1,h2,h3,h4,h5,h6,i, 
+	.h1, .h2, .h3, .h4, .h5, .h6 { 
+		color: $dmoon-cream; 
+	}
+	
+	a {
+		&:not([class^='button'], [class^='link-hover']) {
+			color: $dmoon-gold;
+			&:hover, &:focus { 
+				color: lighten($dmoon-gold, 10%); 
+			}
+		}
+	}
+	
+	// Section backgrounds
+	section {
+		background-color: $dmoon-dark;
+		
+		&:nth-child(even) {
+			background-color: $dmoon-dark-gray;
+		}
+	}
 }
 
 //

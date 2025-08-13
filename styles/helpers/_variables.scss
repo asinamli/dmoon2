@@ -16,20 +16,32 @@ $font-weight-regular: 400;
 $font-weight-light: 300;
 
 //
+// D'Moon Patisserie Theme Colors //
+//
+$dmoon-gold: #DAA520;
+$dmoon-cream: #F5F5DC;
+$dmoon-dark: #1a1a1a;
+$dmoon-dark-gray: #2d2d2d;
+$dmoon-text-light: #e6e6e6;
+$dmoon-accent: #8B4513;
+
+//
 // Colors //
 //
-$dark: rgb(28, 29, 36);
-$dark-90: rgba(28, 29, 36, 0.9);
-$dark-85: rgba(28, 29, 36, 0.85);
-$dark-80: rgba(28, 29, 36, 0.8);
-$dark-70: rgba(28, 29, 36, 0.7);
-$dark-60: rgba(28, 29, 36, 0.6);
-$dark-50: rgba(28, 29, 36, 0.5);
-$dark-40: rgba(28, 29, 36, 0.4);
-$dark-30: rgba(28, 29, 36, 0.3);
-$dark-20: rgba(28, 29, 36, 0.2);
-$dark-10: rgba(28, 29, 36, 0.1);
-$dark-05: rgba(28, 29, 36, 0.05);
+$primary: $dmoon-gold;
+$secondary: $dmoon-cream;
+$dark: $dmoon-dark;
+$dark-90: rgba(26, 26, 26, 0.9);
+$dark-85: rgba(26, 26, 26, 0.85);
+$dark-80: rgba(26, 26, 26, 0.8);
+$dark-70: rgba(26, 26, 26, 0.7);
+$dark-60: rgba(26, 26, 26, 0.6);
+$dark-50: rgba(26, 26, 26, 0.5);
+$dark-40: rgba(26, 26, 26, 0.4);
+$dark-30: rgba(26, 26, 26, 0.3);
+$dark-20: rgba(26, 26, 26, 0.2);
+$dark-10: rgba(26, 26, 26, 0.1);
+$dark-05: rgba(26, 26, 26, 0.05);
 $black-90: rgba(0, 0, 0, 0.9);
 $black-85: rgba(0, 0, 0, 0.85);
 $black-80: rgba(0, 0, 0, 0.8);

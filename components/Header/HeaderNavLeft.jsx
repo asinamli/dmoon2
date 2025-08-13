@@ -23,10 +23,16 @@ const HeaderNavLeft = ({ data }) => {
     }, [isMenuVisible]);
 
     return (
-        <div className={`header nav-left ${isMenuVisible ? 'header-menu-show' : ''}`}>
+        <div className={`header nav-left ${isMenuVisible ? 'header-menu-show' : ''}`} style={{position: 'relative', zIndex: 1000}}>
             <div className="container-fluid px-xxl-5">
                 <div className="header-logo">
-                    <h5 className="uppercase">{data.logoText}</h5>
+                    <h5 className="uppercase" style={{
+                        color: data.logoColor || '#00797E',
+                        margin: 0,
+                        fontWeight: 'bold',
+                        fontSize: '20px',
+                        letterSpacing: '1px'
+                    }}>{data.logoText}</h5>
                 </div>
                 <div className="header-menu nav-link-hover-line">
                     <ul className="nav">
@@ -38,16 +44,31 @@ const HeaderNavLeft = ({ data }) => {
                     </ul>
                 </div>
                 <div className="header-extra ms-4">
-                    <div className="d-flex align-items-center">
-                        <ul className="list-inline-lg">
-                            {data.socialLinks.map((link, index) => (
-                                <li key={index}>
-                                    <a href={link.href}><i className={link.iconClass}></i></a>
-                                </li>
-                            ))}
-                        </ul>
-                        <a className="button button-sm button-dark button-rounded button-hover-slide ms-3 ms-lg-4" href="#"><span data-text="Button">Button</span></a>
-                    </div>
+                    <ul className="list-inline-lg">
+                        {data.socialLinks.map((link, index) => (
+                            <li key={index}>
+                                <a 
+                                    href={link.href} 
+                                    style={{
+                                        color: '#00797E',
+                                        fontSize: '18px',
+                                        transition: 'all 0.3s ease',
+                                        padding: '8px'
+                                    }}
+                                    onMouseEnter={(e) => {
+                                        e.target.style.color = '#005f63';
+                                        e.target.style.transform = 'scale(1.2)';
+                                    }}
+                                    onMouseLeave={(e) => {
+                                        e.target.style.color = '#00797E';
+                                        e.target.style.transform = 'scale(1)';
+                                    }}
+                                >
+                                    <i className={link.iconClass}></i>
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
                 </div>
                 <button className={`mobile-menu-toggle ${isMenuVisible ? 'toggle-close' : ''}`} onClick={toggleMobileMenu}>
                     <span></span>

@@ -1,15 +1,15 @@
 export const callToActionData = {
     business: {
         backgroundImage: '/images/bg.png',
-        title: "lorem ipsum dolor sit amet",
-        description: "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua",
+        title: "D'Moon Patisserie'de Sizi Bekliyoruz",
+        description: "Üçüncü nesil kahve ve günlük taze tatlılarımızla gününüze keyif katın. Sakin atmosferimizde çalışın, sohbet edin ve kendinize bir mola verin.",
         button1: {
-            text: "Daha Fazla Bilgi",
-            link: "#"
+            text: "Menümüzü Keşfet",
+            link: "/menu"
         },
         button2: {
-            text: "İletişime Geç",
-            link: "#"
+            text: "Bizi Ziyaret Et",
+            link: "/contact"
         },
     },
     corporate: {

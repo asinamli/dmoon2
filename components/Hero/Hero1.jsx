@@ -7,9 +7,9 @@ const HeroBusiness = ({ data }) => {
                 <div className="container">
                     <div className="row">
                         <div className="col-12 col-xl-10 offset-xl-1">
-                            <h1 className="display-1 fw-semi-bold uppercase display-xl">
+                            <h1 className="display-1 fw-semi-bold uppercase display-xl" style={{color: '#333'}}>
                                 <span className="d-block">{data.text1}</span>
-                                <span className="d-block font-family-poppins fw-bold stroke-text text-center">{data.text2}</span>
+                                <span className="d-block font-family-poppins fw-bold stroke-text text-center" style={{color: '#00797E'}}>{data.text2}</span>
                                 <span className="d-block text-end">{data.text3}</span>
                             </h1>
                         </div>

@@ -13,20 +13,20 @@ export const aboutData = {
     business: {
         image1: {
             logo: Image1,
-            alt: ""
+            alt: "D'Moon Patisserie İç Mekan"
         },
         image2: {
             logo: Image2,
-            alt: ""
+            alt: "D'Moon Patisserie Tatlılar"
         },
         title: {
-            first: "Lezzetlerimiz kadar",
-            highlight: "memnuniyetiniz de",
-            last: "önemli",
+            first: "D'Moon Patisserie'de",
+            highlight: "kalite ve lezzet",
+            last: "bir arada",
         },
-        description: "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud",
+        description: "Üçüncü nesil kahve uzmanlığı ile günlük taze hazırladığımız tatlıları buluşturuyoruz. 2020'den beri İstanbul'un kalbinde hizmet veren D'Moon Patisserie, konuklarına eşsiz bir deneyim sunuyor.",
         button: {
-            link: "#",
+            link: "/about",
         }
     },
     corporate: {

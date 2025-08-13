@@ -3,10 +3,38 @@ import Image2 from '@/public/images/1260x500.png';
 
 export const heroData = {
     business: {
-        backgroundImage: 'images/moon3.png',
-        text1: 'Mevsimsel lezzetlerle,',
-        text2: 'duyularınızı',
-        text3: 'uyandırın',
+        logoText: 'D\'MOON PATISSERIE',
+        logoColor: '#00797E',
+        backgroundImage: 'images/hero-dmoon-main.jpg',
+        text1: 'Üçüncü nesil kahve ile',
+        text2: 'günlük taze',
+        text3: 'lezzetler',
+        slides: [
+            {
+                image: '/images/hero-dmoon-1.jpg',
+                title: 'Üçüncü Nesil Kahve Deneyimi',
+                subtitle: 'D\'Moon Patisserie\'de',
+                description: 'Özenle seçilmiş kahve çekirdekleri ile hazırlanan özel karışımlarımız ve el yapımı tatlılarımızla gününüze keyif katın.',
+                buttonText: 'Menümüzü Keşfet',
+                buttonLink: '/menu'
+            },
+            {
+                image: '/images/hero-dmoon-2.jpg',
+                title: 'Günlük Taze El Yapımı Tatlılar',
+                subtitle: 'Her Gün Yeniden',
+                description: 'San Sebastian cheesecake\'ten tiramisu\'ya, günlük taze hazırladığımız tatlılarımızla damak zevkinizi şımartın.',
+                buttonText: 'Tatlı Çeşitlerimiz',
+                buttonLink: '/menu#desserts'
+            },
+            {
+                image: '/images/hero-dmoon-3.jpg',
+                title: 'Çalışma ve Sosyalleşme Alanı',
+                subtitle: 'Rahat Ortam',
+                description: 'Hızlı WiFi, şarj imkanları ve sakin atmosferi ile çalışmak, ders yapmak veya arkadaşlarınızla vakit geçirmek için ideal.',
+                buttonText: 'Bizi Ziyaret Et',
+                buttonLink: '/contact'
+            }
+        ]
     },
     corporate: {
         backgroundImage: 'images/d.moon.jpg',

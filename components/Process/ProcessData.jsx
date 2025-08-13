@@ -4,9 +4,9 @@ import CanlıMüzikImage from '@/public/images/canlımüzik.jpeg';
 export const processData = {
     business: {
         title: {
-            first: "HABERLER & DUYURULAR  " ,
+            first: "HABERLER & DUYURULAR",
             highlight: "D'MOON",
-            last: " Kafe'den son gelişmeler",
+            last: "Patisserie'den son gelişmeler",
         },
         image: {
             src: CanlıMüzikImage,
@@ -14,10 +14,10 @@ export const processData = {
         },
         process: [
             {
-                title: "🎵 Canlı Müzik Geceleri",
-                description: "Her Cuma 20:00-22:00 arası yerel sanatçılarla akustik performanslar. Rezervasyon önerilir.",
+                title: "☕ Yeni Cold Brew Çeşitleri",
+                description: "Soğuk kahve severlere özel, 12 saat soğuk demleme tekniği ile hazırlanan yeni çeşitlerimiz menümüze eklendi.",
                 date: "15 Aralık 2024",
-                category: "Etkinlik"
+                category: "Yeni Ürün"
             },
             {
                 title: "❄️ Kış Menüsü Açıldı",
@@ -26,10 +26,10 @@ export const processData = {
                 category: "Menü"
             },
             {
-                title: "🍰 Yeni Pasta Çeşitleri",
-                description: "Cheesecake, Tiramisu ve San Sebastian tatlıları artık her gün taze olarak servis ediliyor.",
+                title: "🍰 Hafta Sonu Özel",
+                description: "Cumartesi ve Pazar günleri özel brunch tatlıları ve öğleden sonra fresh pasta çeşitleri sunuyoruz.",
                 date: "5 Aralık 2024",
-                category: "Tatlı"
+                category: "Özel Menü"
             },
         ]
     },

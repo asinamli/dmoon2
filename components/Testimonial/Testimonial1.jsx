@@ -59,11 +59,11 @@ const Testimonial1 = ({ data }) => {
                                     <div className="d-flex align-items-center mb-3">
                                         <Image className="img-avatar-70" src={testimonial.avatar.image} alt={testimonial.avatar.alt} />
                                         <div className="ps-3">
-                                            <h5 className="mb-1">{testimonial.name}</h5>
-                                            <span>{testimonial.position}</span>
+                                            <h5 className="mb-1" style={{color: '#00797E'}}>{testimonial.name}</h5>
+                                            <span style={{color: '#666'}}>{testimonial.position}</span>
                                         </div>
                                     </div>
-                                    <p className="font-family-tertiary fs-4 fst-italic text-dark-40">{testimonial.text}</p>
+                                    <p className="font-family-tertiary fs-4 fst-italic" style={{color: '#666'}}>{testimonial.text}</p>
                                 </SwiperSlide>
                             ))}
                         </Swiper>

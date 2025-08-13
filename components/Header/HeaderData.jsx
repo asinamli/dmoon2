@@ -1,25 +1,19 @@
 export const headerData = {
     business: {
-        
-        logoText: 'D\'MOON',
+        logoText: 'D\'MOON PATISSERIE',
         logoColor: '#00797E',
         menuItems: [
-            { text: 'Anasayfa', href: '#' },
-{ 
-                text: 'Kurumsal', 
-                href: '#',
-                submenu: [
-                    { text: 'Hakkımızda', href: '#' },
-                    { text: 'Vizyon-Misyon', href: '#' }
-                ]
-            },            { text: 'Müşteriler', href: '#' },
-            { text: 'Hizmetler', href: '#' },
-            { text: 'İletişim', href: '#' },
+            { text: 'Anasayfa', href: '/' },
+            { text: 'Hakkımızda', href: '/about' },
+            { text: 'Menü', href: '/menu' },
+            { text: 'Hizmetler', href: '/services' },
+            { text: 'Blog', href: '/blog' },
+            { text: 'İletişim', href: '/contact' },
         ],
         socialLinks: [
-            { href: '#', iconClass: 'bi bi-facebook' },
-            { href: '#', iconClass: 'bi bi-twitter-x' },
-            { href: '#', iconClass: 'bi bi-instagram' },
+            { href: 'https://instagram.com/dmoon.patisserie', iconClass: 'bi bi-instagram' },
+            { href: 'https://facebook.com/dmoon.patisserie', iconClass: 'bi bi-facebook' },
+            { href: 'https://twitter.com/dmoon_patisserie', iconClass: 'bi bi-twitter-x' },
         ],
     },
     corporate: {

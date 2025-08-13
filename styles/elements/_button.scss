@@ -22,10 +22,18 @@ a, button {
 .button {
 	position: relative;
 	display: inline-block;
-	background: $button-gray;
-	color: $dark;
+	background: $dmoon-gold;
+	color: $dmoon-dark;
 	padding: 13px 30px;
 	font-family: $font-family-secondary;
+	font-weight: $font-weight-medium;
+	border: 2px solid $dmoon-gold;
+	
+	&:hover {
+		background: transparent;
+		color: $dmoon-gold;
+		border-color: $dmoon-gold;
+	}
 }
 
 

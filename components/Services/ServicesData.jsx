@@ -6,23 +6,23 @@ export const servicesData = {
     business: [
         {
             number: "01",
-            title: "Catering Hizmeti",
-            listItems: ["List item", "List item", "List item"]
+            title: "Yarı Self Servis & Masada Servis",
+            listItems: ["Hızlı sipariş sistemi", "Masada rahat servis", "Esnek hizmet seçenekleri"]
         },
         {
             number: "02",
-            title: "WiFi & Çalışma Alanı",
-            listItems: ["List item", "List item", "List item"]
+            title: "Al-Götür / Paket Servis",
+            listItems: ["Sıcak/soğuk içecek paketleme", "Taze tatlı ambalajlama", "Yoğun tempo çözümü"]
         },
         {
             number: "03",
-            title: "HACCP Belgesi",
-            listItems: ["List item", "List item", "List item"]
+            title: "Çalışma ve Dinlenme Alanları",
+            listItems: ["Rahat koltuklar & geniş masalar", "Loş ışık köşeleri", "Laptop dostu ortam"]
         },
         {
             number: "04",
-            title: "ISO Kalite Belgesi",
-            listItems: ["List item", "List item", "List item"]
+            title: "Günlük Taze Ürün Garantisi",
+            listItems: ["Her gün taze hazırlık", "Mutfak kalite kontrolü", "En taze lezzet eşleştirme"]
         }
     ],
     corporate: [

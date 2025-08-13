@@ -13,8 +13,8 @@ const Services1 = ({ data }) => {
                                     <h2 className="display-4 font-family-poppins fw-bold stroke-text">{service.number}</h2>
                                 </div>
                                 <div className="col-12 col-lg-8">
-                                    <h2 className="fw-medium">{service.title}</h2>
-                                    <ul className="list-inline-dot">
+                                    <h2 className="fw-medium" style={{color: '#00797E'}}>{service.title}</h2>
+                                    <ul className="list-inline-dot" style={{color: '#666'}}>
                                         {service.listItems.map((item, index) => (
                                             <li key={index}>{item}</li>
                                         ))}

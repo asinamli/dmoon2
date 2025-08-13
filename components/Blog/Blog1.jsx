@@ -28,8 +28,8 @@ const Blog1 = ({ data }) => {
                 <div className="row g-4 g-lg-5 align-items-center">
                     <div className="col-12 col-lg-5 col-xl-4">
                         <div className="d-inline-block px-3 py-2 rounded-pill sm-heading title-fade-gradient-1 text-gradient-1 mb-3">{data.title}</div>
-                        <h2 className="font-family-tertiary">{data.subtitle}</h2>
-                        <p>{data.description}</p>
+                        <h2 className="font-family-tertiary" style={{color: '#333'}}>{data.subtitle}</h2>
+                        <p style={{color: '#666'}}>{data.description}</p>
                         <ul className="list-inline mt-3">
                             <li>
                                 <button className="button-circle button-circle-dark button-circle-hover-slide blog-slider-2sm-prev" onClick={() => sliderRef.current?.slidePrev()} aria-label="Prev Slide">

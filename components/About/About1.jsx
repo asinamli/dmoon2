@@ -17,8 +17,8 @@ const About1 = ({ data }) => {
                         </div>
                     </div>
                     <div className="col-12 col-lg-7 custom-col">
-                        <h2 className="display-5 fw-medium mb-3">{data.title.first} <span className="text-highlight-gradient-1">{data.title.highlight}</span> {data.title.last}</h2>
-                        <p>{data.description}</p>
+                        <h2 className="display-5 fw-medium mb-3" style={{color: '#333'}}>{data.title.first} <span className="text-highlight-gradient-1">{data.title.highlight}</span> {data.title.last}</h2>
+                        <p style={{color: '#666'}}>{data.description}</p>
                         <a className="button button-lg button-rounded button-gradient-1 button-hover-slide mt-4 mt-lg-5" href={data.button.link}><span data-text="Hakkımızda Daha Fazla Bilgi">Hakkımızda Daha Fazla Bilgi</span></a>
                     </div>
                 </div>

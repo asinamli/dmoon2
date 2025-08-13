@@ -47,6 +47,17 @@
 @import "components/header";
 @import "components/portfolio";
 @import "components/preloader";
+@import "components/dmoon-animations";
+
+// D'Moon Global Theme
+body {
+    background: linear-gradient(135deg, #f0f8f7 0%, #e8f4f3 100%);
+    min-height: 100vh;
+}
+
+.bg-gray {
+    background: rgba(0, 121, 126, 0.03) !important;
+}
 
 //
 // Utilities //

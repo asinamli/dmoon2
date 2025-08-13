@@ -7,7 +7,11 @@ const defaultMetaData = {
 };
 
 const themes = {
-    business: { title: 'Business', description: '', keywords: '' },
+    business: { 
+        title: 'D\'Moon Patisserie - Anasayfa', 
+        description: 'İstanbul\'da üçüncü nesil kahve ve günlük taze el yapımı tatlılar. D\'Moon Patisserie\'de eşsiz lezzetler ve sakin çalışma ortamı.', 
+        keywords: 'kahve, tatlı, patisserie, istanbul, üçüncü nesil kahve, cheesecake, tiramisu, çalışma alanı, wifi' 
+    },
     corporate: { title: 'Corporate', description: '', keywords: '' },
     creativeAgency: { title: 'Creative Agency', description: '', keywords: '' },
     interior: { title: 'Interior', description: '', keywords: '' },
@@ -53,9 +57,9 @@ const themes = {
 };
 
 export const mainData = {
-    websiteTitle: 'Nuur',
-    description: 'Multipurpose HTML5 Template',
-    keywords: 'nuur, multipurpose, template',
+    websiteTitle: 'D\'Moon Patisserie',
+    description: 'İstanbul\'da üçüncü nesil kahve ve günlük taze tatlılar',
+    keywords: 'kahve, tatlı, patisserie, istanbul, dmoon, üçüncü nesil kahve',
     favicon: Favicon,
     ...Object.fromEntries(
         Object.entries(themes).map(([key, value]) => [
